@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python compilation
+__pycache__/
+*.pyc
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# docker
+bgg-recsys/
+# database
+*.sql

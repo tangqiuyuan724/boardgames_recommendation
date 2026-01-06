@@ -1,0 +1,5 @@
+aiohttp
+lxml
+psycopg2-binary
+python-dotenv
+tenacity
